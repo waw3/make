@@ -3,3 +3,4 @@ node_modules
 dist
 tests/bootstrap-custom.php
 .DS_Store
+config.bat
